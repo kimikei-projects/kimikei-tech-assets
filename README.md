@@ -10,5 +10,6 @@ code.
 |---|---|
 | `branding/kimikei-tech-banner.png` | Channel banner |
 | `branding/kimikei-tech-avatar.png` | Channel avatar |
+| `thumbnails/channel-intro-v2.png` | Thumbnail for the channel intro video |
 
 Files are served from `https://raw.githubusercontent.com/kimikei-projects/kimikei-tech-assets/main/<path>`.
